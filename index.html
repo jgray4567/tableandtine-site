@@ -1,34 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Table & Tine</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#FAF8F5;color:#2E2E2E;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
-.container{max-width:480px;text-align:center}
-.logo-img{width:120px;height:auto;margin-bottom:16px}
-.tagline{color:#8A8580;font-size:1.1em;margin-bottom:40px}
-.links{display:flex;flex-direction:column;gap:12px}
-.links a{display:block;padding:14px 24px;background:#fff;border:1px solid #e0e0e0;border-radius:10px;text-decoration:none;color:#3B6B4F;font-weight:500;font-size:0.95em;transition:all 0.2s}
-.links a:hover{background:#3B6B4F;color:#fff;border-color:#3B6B4F;transform:translateY(-1px);box-shadow:0 4px 12px rgba(59,107,79,0.2)}
-.links a .icon{margin-right:8px}
-footer{margin-top:48px;font-size:0.8em;color:#8A8580}
-</style>
+<meta name="theme-color" content="#faf8f5">
+<title>Table &amp; Tine | Recipes for iPhone</title>
+<meta name="description" content="Save recipes from links, scans and handwritten cards. Cook one step at a time, keep a journal and share a recipe with friends.">
+<link rel="canonical" href="https://tableandtine.com/">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<div class="container">
-    <a href="/"><img src="assets/tandt-logo-stacked.svg" alt="Table & Tine stacked logo" class="logo-img"></a>
-    <div class="tagline">Your recipes. Your kitchen. Your way.</div>
-    <div class="links">
-        <a href="legal/terms.html">Terms of Service</a>
-        <a href="legal/privacy.html">Privacy Policy</a>
-        <a href="legal/guidelines.html">Community Guidelines</a>
-        <a href="legal/dmca.html">DMCA Policy</a>
-        <a href="legal/support.html">Support & FAQ</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a href="/"><img class="wordmark" src="/assets/T-and-TLogo_1line_GR.png" width="533" height="71" alt="Table &amp; Tine"></a>
+  <nav aria-label="Main"><a href="/guide/">User guide</a><a href="/legal/support.html">Support</a></nav>
+</header>
+<main id="main" class="home">
+  <section class="hero">
+    <div class="pitch">
+      <p class="eyebrow">Table &amp; Tine · iPhone beta</p>
+      <h1>Your recipes,<br><em>in one place.</em></h1>
+      <p class="intro">Save a link, scan a handwritten card or type a favorite from memory. Follow each step as you cook and keep a note for next time.</p>
+      <div class="actions"><a class="primary" href="/guide/">Explore the user guide <span aria-hidden="true">→</span></a><a href="/legal/support.html#testflight">Using TestFlight</a></div>
     </div>
-    <footer>© 2026 Table & Tine. All rights reserved.</footer>
-</div>
+    <a class="shelf" href="/guide/#library" aria-label="Learn how to use your recipe library">
+      <img src="/assets/guide/library.png" width="1320" height="2868" fetchpriority="high" alt="The recipe library on iPhone with favorite buttons, cookbook shortcuts and search">
+    </a>
+  </section>
+  <section class="jump" aria-labelledby="start">
+    <h2 id="start">What would you like to do?</h2>
+    <div class="shortcuts">
+      <a href="/guide/#add"><span>01</span>Save a recipe</a>
+      <a href="/guide/#cook"><span>02</span>Start cooking</a>
+      <a href="/guide/#share"><span>03</span>Share with a friend</a>
+      <a href="/guide/#backup"><span>04</span>Back up my library</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <a href="/">Table &amp; Tine</a><a href="/guide/">User guide</a><a href="/legal/support.html">Support</a>
+  <a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/legal/guidelines.html">Community guidelines</a><a href="/legal/dmca.html">DMCA</a>
+  <span>© 2026 Table &amp; Tine</span>
+</footer>
 </body>
 </html>
