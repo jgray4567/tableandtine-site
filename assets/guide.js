@@ -3,11 +3,11 @@ const viewer = document.querySelector('#screenshot');
 if (viewer && typeof viewer.showModal === 'function') {
   const full = viewer.querySelector('#full');
   const photo = viewer.querySelector('img');
-  for (const link of document.querySelectorAll('.shot')) {
+  for (const link of document.querySelectorAll('.shot, .inline-zoom')) {
     link.addEventListener('click', event => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      photo.alt = link.querySelector('img').alt;
+      photo.alt = (link.querySelector('img') || document.querySelector('.shot img')).alt;
       full.href = photo.src = link.href;
       viewer.showModal();
     });

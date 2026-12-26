@@ -4,10 +4,86 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf8f5">
-<title>Table &amp; Tine | Recipes for iPhone</title>
-<meta name="description" content="Save recipes from links, scans and handwritten cards. Cook one step at a time, keep a journal and share a recipe with friends.">
+<title>Table &amp; Tine | Recipe Organizer &amp; Scanner for iPhone</title>
+<link rel="stylesheet" href="/assets/site.css?v=2288205970">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/icon-96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icon-180.png">
+<meta name="description" content="Scan handwritten recipe cards, save recipes from websites, adapt ingredients and share cookbooks. Table &amp; Tine guides you through each step on iPhone.">
 <link rel="canonical" href="https://tableandtine.com/">
-<link rel="stylesheet" href="/assets/site.css">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="Table &amp; Tine">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Table &amp; Tine | Recipe Organizer &amp; Scanner for iPhone">
+<meta property="og:description" content="Scan handwritten recipe cards, save recipes from websites, adapt ingredients and share cookbooks. Table &amp; Tine guides you through each step on iPhone.">
+<meta property="og:url" content="https://tableandtine.com/">
+<meta property="og:image" content="https://tableandtine.com/assets/table-and-tine.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Table &amp; Tine recipe library on iPhone with a grain bowl and strawberry lemonade">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://tableandtine.com/#organization",
+      "name": "Table & Tine",
+      "url": "https://tableandtine.com/",
+      "logo": "https://tableandtine.com/assets/icon-512.png"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://tableandtine.com/#website",
+      "name": "Table & Tine",
+      "alternateName": "Table and Tine",
+      "url": "https://tableandtine.com/",
+      "publisher": {
+        "@id": "https://tableandtine.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tableandtine.com/#page",
+      "url": "https://tableandtine.com/",
+      "name": "Table & Tine | Recipe Organizer & Scanner for iPhone",
+      "description": "Scan handwritten recipe cards, save recipes from websites, adapt ingredients and share cookbooks. Table & Tine guides you through each step on iPhone.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://tableandtine.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://tableandtine.com/#app"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://tableandtine.com/#app",
+      "name": "Table & Tine",
+      "url": "https://tableandtine.com/",
+      "description": "Scan handwritten recipe cards, save recipes from websites, adapt ingredients and share cookbooks. Table & Tine guides you through each step on iPhone.",
+      "applicationCategory": "Food & Drink",
+      "applicationSubCategory": "Recipe organizer",
+      "operatingSystem": "iOS 17 or later",
+      "availableOnDevice": "iPhone",
+      "image": "https://tableandtine.com/assets/icon-512.png",
+      "screenshot": "https://tableandtine.com/assets/guide/library.png",
+      "featureList": [
+        "Handwritten recipe card scanning",
+        "Recipe imports from websites",
+        "Ingredient substitutions",
+        "Cook Mode with timers",
+        "Shared cookbooks in iCloud Drive"
+      ],
+      "publisher": {
+        "@id": "https://tableandtine.com/#organization"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,21 +96,54 @@
     <div class="pitch">
       <p class="eyebrow">Coming soon for iPhone</p>
       <h1>Your recipes,<br><em>in one place.</em></h1>
-      <p class="intro">Save a link, scan a handwritten card or type a favorite from memory. Follow each step as you cook and keep a note for next time.</p>
-      <div class="actions"><a class="primary" href="/guide/">Explore the user guide <span aria-hidden="true">→</span></a><a href="/legal/support.html">Get support</a></div>
+      <p class="intro">Table &amp; Tine is a recipe organizer for iPhone. Save a link, scan a handwritten card or type a favorite from memory. Find it by ingredient and share a copy with a friend.</p>
+      <div class="actions"><a class="primary" href="/guide/">View user guide <span aria-hidden="true">→</span></a><a href="#plans">Free &amp; Premium</a></div>
     </div>
     <a class="shelf" href="/guide/#library" aria-label="Learn how to use your recipe library">
-      <img src="/assets/guide/library.png" width="1320" height="2868" fetchpriority="high" alt="The recipe library on iPhone with favorite buttons, cookbook shortcuts and search">
+      <img src="/assets/preview/library.webp" srcset="/assets/preview/library.webp 560w, /assets/preview/library-large.webp 960w" sizes="(max-width: 700px) min(50vw, 237px), (max-width: 920px) 27vw, min(24vw, 312px)" width="1320" height="2868" fetchpriority="high" alt="The Table &amp; Tine library with recipe photos, favorite buttons, cookbooks and search">
     </a>
   </section>
   <section class="jump" aria-labelledby="start">
+    <p class="eyebrow">Step-by-step guides</p>
     <h2 id="start">What would you like to do?</h2>
     <div class="shortcuts">
-      <a href="/guide/#add"><span>01</span>Save a recipe</a>
-      <a href="/guide/#cook"><span>02</span>Start cooking</a>
-      <a href="/guide/#share"><span>03</span>Share with a friend</a>
-      <a href="/guide/#backup"><span>04</span>Back up my library</a>
+      <a href="/guide/scan-recipe-cards/"><span>01</span>Scan a handwritten recipe</a>
+      <a href="/guide/import-recipes/"><span>02</span>Save a recipe from a website</a>
+      <a href="/guide/adapt-recipes/"><span>03</span>Adapt a recipe for my diet</a>
+      <a href="/guide/shared-cookbooks/"><span>04</span>Start a shared cookbook</a>
     </div>
+  </section>
+  <section class="kitchen" aria-labelledby="cook">
+    <div class="cook-shot"><a href="/guide/#timer"><img src="/assets/preview/timer.webp" width="1170" height="2532" loading="lazy" alt="Step two of Pot Pie Filling with the timer for step one still counting down"></a></div>
+    <div>
+      <p class="eyebrow">Cook Mode</p>
+      <h2 id="cook">Flour on your hands?<br><em>Just say “Next.”</em></h2>
+      <p>Check off ingredients as you prep, then follow one step at a time. Start a timer for the filling and keep an eye on it while you roll out the crust.</p>
+      <p>On iPhones with on-device US English speech recognition, turn on Voice to move between steps hands-free.</p>
+      <a class="steps-link" href="/guide/#cook">Try the Cook Mode walkthrough →</a>
+    </div>
+  </section>
+  <section id="plans" class="compare">
+    <p class="eyebrow">Free &amp; Premium</p>
+    <h2>How many recipes can I save?</h2>
+    <div class="choices">
+      <div>
+        <h3>Free</h3>
+        <p>Save up to <strong>15 personal recipes</strong> in addition to the starter collection. Scan cards, review ingredient swaps, use Cook Mode and <a href="/guide/#share">share a recipe</a>. You can join a shared cookbook for free.</p>
+      </div>
+      <div>
+        <h3>Table &amp; Tine Premium</h3>
+        <p>Save <strong>unlimited personal recipes</strong>, create shared cookbooks and plan meals with one weekly shopping list. Enter up to three ingredients in <a href="/guide/#leftovers">Use It Up</a> to find recipes you already have.</p>
+      </div>
+    </div>
+    <p class="tip">Table &amp; Tine runs on iPhone with iOS 17 or later. No Table &amp; Tine account is required. <a href="/legal/support.html#testflight">Have a TestFlight invitation?</a></p>
+  </section>
+  <section class="quick" aria-labelledby="common">
+    <h2 id="common">Common questions</h2>
+    <details id="handwriting"><summary>Can I keep the original handwriting?</summary><p>Yes. Scan the front and back, then turn on <strong>Keep original pages</strong> before saving. You can <a href="/guide/#scan">open the scans</a> from the recipe whenever you want to check a detail.</p></details>
+    <details id="private-notes"><summary>Can I share a recipe without sharing my notes?</summary><p>Yes. Quick shares include the recipe and source credit. Notes and your <a href="/guide/#journal">Cooking Journal</a> stay out unless you choose to include them. Check for anything personal in the directions, too.</p></details>
+    <details id="backup"><summary>Can I move my recipes to another iPhone?</summary><p>Yes. Create a library backup in Files, save it to a private iCloud Drive folder and restore it on your new phone. <a href="/guide/#backup">Make a new backup</a> after changes. Each file captures a single point in time.</p></details>
+    <a class="steps-link" href="/legal/support.html">Browse all support questions →</a>
   </section>
 </main>
 <footer class="site-footer">
@@ -42,5 +151,6 @@
   <a href="/legal/privacy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/legal/guidelines.html">Community guidelines</a><a href="/legal/dmca.html">DMCA</a>
   <span>© 2026 Table &amp; Tine</span>
 </footer>
+<script src="/assets/support.js?v=2cc45f433e" defer></script>
 </body>
 </html>
