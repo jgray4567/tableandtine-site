@@ -77,6 +77,7 @@
     <p class="eyebrow">Table &amp; Tine for iPhone</p>
     <h1>Support</h1>
     <p class="intro">Find answers about Table &amp; Tine or follow the step-by-step <a href="/guide/">user guide</a> on your iPhone.</p>
+    <p>Testing by invitation? Open Table &amp; Tine in TestFlight to send feedback. <a href="#feedback">See what to include</a>.</p>
     <div class="contacts">
       <a href="mailto:support@tableandtine.com">Email support</a>
       <a href="mailto:privacy@tableandtine.com">Privacy questions</a>
@@ -133,6 +134,11 @@
         <summary>Why didn’t a link or its photo import?</summary>
         <p>Some sites block access or leave out recipe details. In <strong>Import from URL</strong>, tap <strong>Paste recipe text instead</strong> to keep the source link. Paste the recipe and tap <strong>Review on this device</strong>.</p>
         <p>For a photo, turn on <strong>Include the site’s photo if available</strong> before importing. If it fails, choose <strong>Retry photo</strong> or <strong>Review without photo</strong>.</p>
+      </details>
+      <details id="online-import">
+        <summary>What leaves my iPhone when I import a recipe?</summary>
+        <p>Use a public link without personal details. Your iPhone tries to read an HTTPS page directly from the site. If you see <strong>Send link for AI import?</strong>, check the address. <strong>Send link</strong> sends that address to Table &amp; Tine. Our service may send page content to Ollama for processing. Choose <strong>Paste recipe text instead</strong> to skip this step. Earlier TestFlight builds may send a link automatically.</p>
+        <p>For a scan, <strong>Review Recipe</strong> works on your iPhone. AI import can send all the reviewed text or the selected photo crop to Table &amp; Tine and Ollama. Check for personal details before confirming. See the <a href="/legal/privacy.html">privacy policy</a> for details on processing and service logs.</p>
       </details>
       <details id="offline">
         <summary>Can I import pasted text without sending it online?</summary>
@@ -251,7 +257,12 @@
       <details id="premium">
         <summary>What happens at the free recipe limit?</summary>
         <p>The free plan holds 15 personal recipes, including saved variations. The included starter recipes don’t count toward that limit. You can still cook from your library at the limit.</p>
-        <p>Premium lets you save unlimited personal recipes, plan meals, make one shopping list for the week and create a shared cookbook. Joining a shared cookbook is free.</p>
+        <p>Premium lets you save unlimited personal recipes, plan meals, make one shopping list for the week, use <a href="#use-it-up">Use It Up</a> and create a shared cookbook. Joining a shared cookbook is free.</p>
+      </details>
+      <details id="trial">
+        <summary>How does the Premium free trial work?</summary>
+        <p>Both plans include the same Premium features. Eligible subscribers can try one plan free for a week. You get one introductory offer across the two plans. Switching between monthly and annual billing does not start a second trial.</p>
+        <p>Check the price, trial eligibility and renewal date in the App Store before confirming. To avoid a charge, <a href="#cancel">cancel at least 24 hours before the trial ends</a>. <a href="#test-purchases">TestFlight purchases work differently</a>.</p>
       </details>
       <details id="restore-purchases">
         <summary>How do I restore Premium?</summary>
