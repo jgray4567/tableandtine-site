@@ -98,7 +98,7 @@
 <ul>
 <li>Apple handles subscription purchases. The app checks eligibility for offers and access to Premium through the App Store. We do not receive your payment details.</li>
 <li>On a supported iPhone, opening Image Playground passes the description you approve to Apple’s image creation tool. Tapping an Instacart search link opens a search for that ingredient.</li>
-<li>If you email us for help, we receive your email address and the information you include. Please hide private details in screenshots.</li>
+<li>Cloudflare Email Routing forwards messages sent to our support, privacy and legal addresses to our inbox. We receive your email address and the information you include. Please hide private details in screenshots.</li>
 </ul>
 <p>The app does not request access to your contacts, precise location, browsing history, biometric information or Health data. It has no third-party analytics or advertising software. We do not use your recipes for advertising, track you across apps or sell information to data brokers.</p>
 
@@ -106,7 +106,8 @@
 <ul>
 <li><strong>On your iPhone.</strong> Delete individual personal recipes or use <strong>Settings → Danger Zone → Delete All My Recipes</strong>. The included starter recipes remain. You can export recipes in Markdown or JSON through <strong>Settings → Import &amp; Export</strong>.</li>
 <li><strong>Other copies.</strong> Deleting a recipe from your iPhone does not remove copies in backups, shared folders or other people’s libraries. Manage those files separately.</li>
-<li><strong>Service records.</strong> The recipe service handles submitted text and images in memory and uses network addresses to limit requests. Access logs can include the request time, route, result, duration and IP address. Error logs may contain details of failed requests, including recipe links and information in those links. These records have no automatic expiration date and remain until manually removed.</li>
+<li><strong>Recipe service.</strong> We process submitted text and images in memory and use IP addresses to limit requests. The application’s access log records the type of request, the route, the result and how long the request took. It omits client IP addresses, recipe links and recipe content. When the log reaches 5 MB, the service starts a new file and keeps up to three previous files. How long those records last depends on traffic.</li>
+<li><strong>Other service records.</strong> Separate system error logs can contain connection details and have no fixed retention period. Earlier logs may include IP addresses and failed recipe links, including details in those links. Those logs remain until manually removed. If we temporarily switch back to the earlier service during recovery, it can record IP addresses again.</li>
 <li><strong>Your choices.</strong> Change camera, photo, microphone, speech or notification permissions in iPhone Settings. Choose on-device review to avoid sending future imports to our recipe service. To ask about or request deletion of information we hold, email <a href="mailto:privacy@tableandtine.com">privacy@tableandtine.com</a>. For an import, an approximate time and the type of request can help us identify the relevant records. Please leave private links and recipe photos out of the message.</li>
 </ul>
 
